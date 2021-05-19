@@ -1,1 +1,1 @@
-#Welcome to the RESISTANCE wiki!
+Welcome to the RESISTANCE wiki!
